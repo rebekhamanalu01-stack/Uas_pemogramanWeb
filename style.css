@@ -1522,3 +1522,30 @@ html.js .reveal.is-visible {
     grid-template-columns: repeat(4, 1fr);
   }
 }
+
+/* 17. TAMBAHAN FASE 2 ---------------------------------------- */
+.section-foot {
+  margin: var(--space-4) 0 0;
+  text-align: center;
+}
+
+/* Perbaikan: .reveal.is-visible (spesifisitas lebih tinggi) menimpa efek
+   hover kartu. Aturan di bawah mengembalikan hover angkat dan transisi. */
+html.js .product-card.reveal,
+html.js .feature-card.reveal,
+html.js .gallery-item.reveal,
+html.js .team-card.reveal {
+  transition: opacity var(--t-slow) ease-out, transform var(--t-base) ease-out,
+    box-shadow var(--t-base), border-color var(--t-base);
+}
+
+html.js .product-card.reveal.is-visible:hover,
+html.js .product-card.reveal.is-visible:focus-within {
+  transform: translateY(-6px);
+}
+
+html.js .feature-card.reveal.is-visible:hover,
+html.js .gallery-item.reveal.is-visible:hover,
+html.js .team-card.reveal.is-visible:hover {
+  transform: translateY(-4px);
+}
