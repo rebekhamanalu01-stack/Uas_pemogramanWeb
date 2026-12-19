@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katalog Produk | Chika Cake and Bakery</title>
+  <meta name="description" content="Katalog bolu, roti, donat, dan oleh-oleh Chika Cake and Bakery dari Tapanuli Utara. Cari produk dan saring berdasarkan kategori.">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="Assets/logo.jpeg" alt="Logo Chika Cake and Bakery" width="48" height="48">
+        <span class="brand-name">Chika Cake<small>and Bakery</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Buka menu navigasi">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a class="active" href="katalog.html" aria-current="page">Katalog</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="fitur.html">Keranjang</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten">
+    <section class="page-header" aria-labelledby="judul-halaman">
+      <div class="container">
+        <h1 id="judul-halaman">Katalog Produk</h1>
+        <p>Jelajahi bolu, roti, donat, dan oleh-oleh khas Chika. Ketik kata kunci atau pilih kategori untuk menemukan favorit Anda.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="judul-daftar">
+      <div class="container">
+        <h2 class="visually-hidden" id="judul-daftar">Daftar Produk</h2>
+
+        <form class="toolbar" role="search" aria-label="Cari dan saring produk" id="form-katalog" novalidate>
+          <div class="search-box">
+            <label for="cari-produk">Cari nama atau deskripsi produk</label>
+            <input class="form-control" type="search" id="cari-produk" name="q" placeholder="Contoh: bolu, donat, keju, cokelat" autocomplete="off" maxlength="100">
+          </div>
+          <div>
+            <p class="mb-0" id="label-kategori"><strong>Filter kategori</strong></p>
+            <div class="filter-group" id="filter-kategori" role="group" aria-labelledby="label-kategori"></div>
+          </div>
+        </form>
+
+        <p class="result-info" id="info-hasil" role="status" aria-live="polite"></p>
+
+        <div class="product-grid" id="katalog-grid">
+          <noscript>
+            <p class="empty-state">Katalog membutuhkan JavaScript. Silakan aktifkan JavaScript di peramban Anda untuk melihat daftar produk.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img class="footer-logo" src="Assets/logo.jpeg" alt="Logo Chika Cake and Bakery" width="64" height="64" loading="lazy">
+          <h2>Chika Cake and Bakery</h2>
+          <p data-config="slogan">Always Fresh, Always Delicious</p>
+          <p data-config="alamat">Kabupaten Tapanuli Utara, Sumatera Utara, Indonesia</p>
+        </div>
+        <div>
+          <h2>Navigasi</h2>
+          <ul class="footer-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="fitur.html">Keranjang</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Hubungi Kami</h2>
+          <p data-config="jamBuka">Setiap hari, 07.00 - 21.00 WIB</p>
+          <p><a href="tel:081200000000" data-config-href="telepon" data-config="telepon">0812-0000-0000</a></p>
+          <p><a href="mailto:halo@chikabakery.example" data-config-href="email" data-config="email">halo@chikabakery.example</a></p>
+          <p><a href="https://github.com/username/Uas_pemogramanWeb" data-config-href="repoUrl">Repositori GitHub</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span data-tahun>2026</span> Chika Cake and Bakery. Proyek website UMKM.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/katalog.js"></script>
+</body>
+</html>
