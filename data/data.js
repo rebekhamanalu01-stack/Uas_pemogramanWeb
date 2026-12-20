@@ -174,7 +174,76 @@ const PRODUK = [
     ketahanan: "Sekitar 1 bulan dalam wadah tertutup",
     unggulan: false
   },
-
+  {
+    id: 10,
+    nama: "Bolu Pandan Toping Keju",
+    kategori: "Cake & Bolu",
+    harga: 40000,
+    foto: FOTO.bolu,
+    alt: "Bolu jadul berbentuk cincin dengan corak marmer cokelat dan krem",
+    ringkas: "Bolu pandan lembut dengan taburan keju parut.",
+    deskripsi: "Bolu jadul beraroma pandan dengan taburan keju parut yang gurih. Teksturnya lembut dan cocok untuk teman minum teh.",
+    bahan: ["Tepung terigu", "Telur", "Pandan", "Keju parut", "Mentega"],
+    porsi: "Satu bolu",
+    ketahanan: "2-3 hari pada suhu ruang",
+    unggulan: false
+  },
+  {
+    id: 11,
+    nama: "Bolu Pandan Mix Toping",
+    kategori: "Cake & Bolu",
+    harga: 50000,
+    foto: FOTO.bolu,
+    alt: "Bolu jadul berbentuk cincin dengan corak marmer cokelat dan krem",
+    ringkas: "Bolu pandan dengan beberapa pilihan topping dalam satu bolu.",
+    deskripsi: "Bolu jadul beraroma pandan dengan campuran topping. Cocok untuk yang suka mencoba beberapa rasa sekaligus.",
+    bahan: ["Tepung terigu", "Telur", "Pandan", "Keju parut", "Meses cokelat"],
+    porsi: "Satu bolu",
+    ketahanan: "2-3 hari pada suhu ruang",
+    unggulan: false
+  },
+  {
+    id: 12,
+    nama: "Bolu Coklat",
+    kategori: "Cake & Bolu",
+    harga: 45000,
+    foto: FOTO.bolu,
+    alt: "Bolu jadul berbentuk cincin dengan corak marmer cokelat dan krem",
+    ringkas: "Bolu jadul rasa cokelat yang lembut dan harum.",
+    deskripsi: "Bolu cokelat bertekstur lembut dengan rasa cokelat yang seimbang. Pilihan aman untuk semua usia.",
+    bahan: ["Tepung terigu", "Telur", "Cokelat", "Mentega", "Gula"],
+    porsi: "Satu bolu",
+    ketahanan: "2-3 hari pada suhu ruang",
+    unggulan: false
+  },
+  {
+    id: 13,
+    nama: "Bolu Pisang Jumbo",
+    kategori: "Cake & Bolu",
+    harga: 80000,
+    foto: FOTO.bolu,
+    alt: "Bolu jadul berbentuk cincin dengan corak marmer cokelat dan krem",
+    ringkas: "Bolu pisang ukuran jumbo yang wangi dan lembut.",
+    deskripsi: "Bolu pisang berukuran jumbo dengan aroma pisang yang harum. Pas untuk acara keluarga atau dibagikan ke banyak orang.",
+    bahan: ["Tepung terigu", "Pisang", "Telur", "Mentega", "Gula"],
+    porsi: "Satu bolu jumbo",
+    ketahanan: "2-3 hari pada suhu ruang",
+    unggulan: false
+  },
+  {
+    id: 14,
+    nama: "Bolu Gulung",
+    kategori: "Cake & Bolu",
+    harga: 65000,
+    foto: FOTO.bolu,
+    alt: "Bolu jadul berbentuk cincin dengan corak marmer cokelat dan krem",
+    ringkas: "Bolu gulung lembut dengan isian krim.",
+    deskripsi: "Bolu gulung berlapis krim yang lembut dan mudah dipotong. Cocok untuk hidangan penutup atau suguhan tamu.",
+    bahan: ["Tepung terigu", "Telur", "Mentega", "Krim", "Gula"],
+    porsi: "Satu gulung",
+    ketahanan: "1-2 hari, simpan di tempat sejuk",
+    unggulan: false
+  }
 ];
 
 const GALERI = [
