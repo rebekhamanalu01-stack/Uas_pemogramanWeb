@@ -1,7 +1,7 @@
 "use strict";
 
 /* =========================================================
-   Chika Cake and Bakery - Skrip interaktif (Fase 4)
+   Chika Cake & Bakery - Skrip interaktif (Fase 4)
    Dipakai di galeri.html (lightbox), fitur.html (keranjang +
    riwayat localStorage) dan kontak.html (validasi form + pesan).
    Menu hamburger dan animasi scroll (IntersectionObserver)
