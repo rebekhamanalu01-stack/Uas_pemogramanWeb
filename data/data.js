@@ -8,11 +8,11 @@
 const CONFIG = {
   namaToko: "Chika Cake and Bakery",
   slogan: "Always Fresh, Always Delicious",
-  alamat: "Kabupaten Tapanuli Utara, Sumatera Utara, Indonesia",
-  jamBuka: "Setiap hari, 07.00 - 21.00 WIB",
-  telepon: "0812-0000-0000",
-  email: "halo@chikabakery.example",
-  repoUrl: "https://github.com/username/Uas_pemogramanWeb",
+  alamat: "Jl. Sisingamangaraja No. 82, Hutatoruan VI, Kec. Tarutung, Kabupaten Tapanuli Utara, Sumatera Utara 22411",
+  jamBuka: "Setiap hari, 07.00 - 22.00 WIB",
+  telepon: "0812-6015-5053",
+  email: "chikabakery@gmail.com",
+ ]
   jumlahItemKatalog: 14,
   fitur: "keranjang",
   validasi: {
