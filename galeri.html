@@ -4,10 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Galeri | Chika Cake and Bakery - Dokumentasi Foto Produk &amp; Outlet</title>
+  <link rel="icon" type="image/jpeg" href="assets/img/logo.jpeg">
   <meta name="description" content="Galeri foto Chika Cake and Bakery: bolu, roti, donat, dan biskuit dari Tapanuli Utara lengkap dengan lokasi, tanggal, dan nama pemotret.">
-  <script>document.documentElement.classList.add('js')</script>
+  <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('chika_tema');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches){t='dark'}if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t)}}catch(e){}</script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#konten">Lewati ke konten utama</a>
@@ -15,9 +16,10 @@
   <header class="site-header">
     <div class="container nav-bar">
       <a class="brand" href="index.html">
-        <img class="brand-logo" src="Assets/logo.jpeg" alt="Logo Chika Cake and Bakery" width="48" height="48">
+        <img class="brand-logo" src="assets/img/logo.jpeg" alt="Logo Chika Cake and Bakery" width="48" height="48">
         <span class="brand-name">Chika Cake<small>and Bakery</small></span>
       </a>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Aktifkan mode gelap"><span class="theme-icon" aria-hidden="true"></span><span class="theme-label">Mode Gelap</span></button>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Buka menu navigasi">
         <span class="bar"></span>
         <span class="bar"></span>
@@ -50,7 +52,7 @@
         <div class="gallery-grid" id="galeri-grid">
           <figure class="gallery-item reveal">
             <button class="gallery-trigger" type="button" aria-haspopup="dialog" aria-label="Perbesar foto: Roti coklat kura-kura">
-              <img src="Assets/Roti%20coklat%20Kura-kura.jpeg" alt="Tangan memegang nampan berisi roti coklat kura-kura dalam kemasan plastik berlogo Chika" loading="lazy" width="800" height="600">
+              <img src="assets/img/roti-coklat-kura-kura.jpeg" alt="Tangan memegang nampan berisi roti coklat kura-kura dalam kemasan plastik berlogo Chika" loading="lazy" width="800" height="600">
             </button>
             <figcaption>
               <strong>Roti coklat kura-kura</strong>
@@ -63,7 +65,7 @@
           </figure>
           <figure class="gallery-item reveal">
             <button class="gallery-trigger" type="button" aria-haspopup="dialog" aria-label="Perbesar foto: Bomboloni dalam box kuning">
-              <img src="Assets/Bomboloni.jpeg" alt="Kotak kuning berisi bomboloni bertabur gula" loading="lazy" width="800" height="600">
+              <img src="assets/img/bomboloni.jpeg" alt="Kotak kuning berisi bomboloni bertabur gula" loading="lazy" width="800" height="600">
             </button>
             <figcaption>
               <strong>Bomboloni dalam box kuning</strong>
@@ -76,7 +78,7 @@
           </figure>
           <figure class="gallery-item reveal">
             <button class="gallery-trigger" type="button" aria-haspopup="dialog" aria-label="Perbesar foto: Roti paha ayam meses cokelat">
-              <img src="Assets/paha%20ayam.jpeg" alt="Kotak kuning berisi roti paha ayam bertabur meses cokelat pada tusuk" loading="lazy" width="800" height="600">
+              <img src="assets/img/paha-ayam.jpeg" alt="Kotak kuning berisi roti paha ayam bertabur meses cokelat pada tusuk" loading="lazy" width="800" height="600">
             </button>
             <figcaption>
               <strong>Roti paha ayam meses cokelat</strong>
@@ -89,7 +91,7 @@
           </figure>
           <figure class="gallery-item reveal">
             <button class="gallery-trigger" type="button" aria-haspopup="dialog" aria-label="Perbesar foto: Donat mini mix toping">
-              <img src="Assets/donat%20mini%20mix%20toping.jpeg" alt="Kotak berisi donat mini dengan aneka topping cokelat, putih, dan hijau" loading="lazy" width="800" height="600">
+              <img src="assets/img/donat-mini-mix-toping.jpeg" alt="Kotak berisi donat mini dengan aneka topping cokelat, putih, dan hijau" loading="lazy" width="800" height="600">
             </button>
             <figcaption>
               <strong>Donat mini mix toping</strong>
@@ -102,7 +104,7 @@
           </figure>
           <figure class="gallery-item reveal">
             <button class="gallery-trigger" type="button" aria-haspopup="dialog" aria-label="Perbesar foto: Donat super mix toping">
-              <img src="Assets/donat%20super%20mix%20toping.jpeg" alt="Kotak kuning berisi donat besar dengan aneka topping" loading="lazy" width="800" height="600">
+              <img src="assets/img/donat-super-mix-toping.jpeg" alt="Kotak kuning berisi donat besar dengan aneka topping" loading="lazy" width="800" height="600">
             </button>
             <figcaption>
               <strong>Donat super mix toping</strong>
@@ -115,7 +117,7 @@
           </figure>
           <figure class="gallery-item reveal">
             <button class="gallery-trigger" type="button" aria-haspopup="dialog" aria-label="Perbesar foto: Kue ananas per kotak">
-              <img src="Assets/ananas%20per%20ktk.jpeg" alt="Kue ananas berbentuk batang berwarna keemasan di atas alas putih" loading="lazy" width="800" height="600">
+              <img src="assets/img/ananas-per-ktk.jpeg" alt="Kue ananas berbentuk batang berwarna keemasan di atas alas putih" loading="lazy" width="800" height="600">
             </button>
             <figcaption>
               <strong>Kue ananas per kotak</strong>
@@ -128,7 +130,7 @@
           </figure>
           <figure class="gallery-item reveal">
             <button class="gallery-trigger" type="button" aria-haspopup="dialog" aria-label="Perbesar foto: Biscuit Yummy Corn dan teh hangat">
-              <img src="Assets/biscuit%20yummy%20corn.jpeg" alt="Kotak Biscuit Yummy rasa corn, biskuit, dan secangkir teh di atas talenan" loading="lazy" width="800" height="600">
+              <img src="assets/img/biscuit-yummy-corn.jpeg" alt="Kotak Biscuit Yummy rasa corn, biskuit, dan secangkir teh di atas talenan" loading="lazy" width="800" height="600">
             </button>
             <figcaption>
               <strong>Biscuit Yummy Corn dan teh hangat</strong>
@@ -141,7 +143,7 @@
           </figure>
           <figure class="gallery-item reveal">
             <button class="gallery-trigger" type="button" aria-haspopup="dialog" aria-label="Perbesar foto: Brownies coklat premium">
-              <img src="Assets/Brownies%20coklat%20premium.jpeg" alt="Kotak kuning terbuka berisi brownies cokelat dengan taburan meses dan lelehan putih" loading="lazy" width="800" height="600">
+              <img src="assets/img/brownies-coklat-premium.jpeg" alt="Kotak kuning terbuka berisi brownies cokelat dengan taburan meses dan lelehan putih" loading="lazy" width="800" height="600">
             </button>
             <figcaption>
               <strong>Brownies coklat premium</strong>
@@ -154,7 +156,7 @@
           </figure>
           <figure class="gallery-item reveal">
             <button class="gallery-trigger" type="button" aria-haspopup="dialog" aria-label="Perbesar foto: Biscuit Yummy Peanuts">
-              <img src="Assets/biscuit%20yummy%20Peanuts.jpeg" alt="Tumpukan biskuit kacang bundar berwarna cokelat keemasan" loading="lazy" width="800" height="600">
+              <img src="assets/img/biscuit-yummy-peanuts.jpeg" alt="Tumpukan biskuit kacang bundar berwarna cokelat keemasan" loading="lazy" width="800" height="600">
             </button>
             <figcaption>
               <strong>Biscuit Yummy Peanuts</strong>
@@ -167,7 +169,7 @@
           </figure>
           <figure class="gallery-item reveal">
             <button class="gallery-trigger" type="button" aria-haspopup="dialog" aria-label="Perbesar foto: Bolu jadul motif marmer">
-              <img src="Assets/bolu%20jadul.jpeg" alt="Bolu jadul berbentuk cincin dengan corak marmer cokelat dan krem" loading="lazy" width="800" height="600">
+              <img src="assets/img/bolu-jadul.jpeg" alt="Bolu jadul berbentuk cincin dengan corak marmer cokelat dan krem" loading="lazy" width="800" height="600">
             </button>
             <figcaption>
               <strong>Bolu jadul motif marmer</strong>
@@ -201,7 +203,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <img class="footer-logo" src="Assets/logo.jpeg" alt="Logo Chika Cake and Bakery" width="64" height="64" loading="lazy">
+          <img class="footer-logo" src="assets/img/logo.jpeg" alt="Logo Chika Cake and Bakery" width="64" height="64" loading="lazy">
           <h2>Chika Cake and Bakery</h2>
           <p data-config="slogan">Always Fresh, Always Delicious</p>
           <p data-config="alamat">Kabupaten Tapanuli Utara, Sumatera Utara, Indonesia</p>
@@ -231,8 +233,8 @@
     </div>
   </footer>
 
-  <script src="js/data.js"></script>
-  <script src="js/main.js"></script>
-  <script src="js/interaktif.js"></script>
+  <script src="data/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/interaktif.js"></script>
 </body>
 </html>
