@@ -1,23 +1,4 @@
-/* =========================================================
-   Chika Cake and Bakery - Global Stylesheet
-   Daftar isi:
-   1. Variabel (satu-satunya tempat definisi warna, font, jarak)
-   2. Reset & dasar
-   3. Utilitas & layout
-   4. Tombol
-   5. Header & navigasi
-   6. Footer
-   7. Hero & page header
-   8. Section, keunggulan, kartu produk
-   9. Tentang
-   10. Katalog (pencarian & filter)
-   11. Detail produk
-   12. Galeri & lightbox
-   13. Fitur keranjang
-   14. Form & kontak
-   15. Animasi
-   16. Responsif
-   ========================================================= */
+
 
 /* 1. VARIABEL ------------------------------------------------ */
 :root {
