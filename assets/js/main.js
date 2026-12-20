@@ -1,13 +1,6 @@
 "use strict";
 
-/* =========================================================
-   Chika Cake and Bakery - Skrip bersama (dimuat di semua halaman)
-   Isi: isi data dari CONFIG, menu hamburger, animasi .reveal,
-   render produk unggulan, tahun otomatis di footer, mode gelap.
-   Bergantung pada data/data.js (dimuat lebih dulu).
-   ========================================================= */
 
-/* ---------- Isi teks/tautan dari CONFIG ---------- */
 function isiKonfigurasi() {
   if (typeof CONFIG === "undefined") {
     return;
