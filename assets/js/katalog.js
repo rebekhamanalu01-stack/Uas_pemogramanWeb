@@ -1,10 +1,6 @@
 "use strict";
 
-/* =========================================================
-   Chika Cake and Bakery - Katalog, pencarian, filter, detail
-   Dipakai di katalog.html dan detail.html.
-   Bergantung pada data/data.js dan assets/js/main.js (dimuat lebih dulu).
-   ========================================================= */
+
 
 const KATALOG_SEMUA = "Semua";
 
