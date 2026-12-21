@@ -6,7 +6,6 @@ const CONFIG = {
   jamBuka: "Setiap hari, 07.00 - 22.00 WIB",
   telepon: "0812-6015-5053",
   email: "chikabakery@gmail.com",
- ]
   jumlahItemKatalog: 14,
   fitur: "keranjang",
   validasi: {
