@@ -6,6 +6,7 @@ const CONFIG = {
   jamBuka: "Setiap hari, 07.00 - 22.00 WIB",
   telepon: "0812-6015-5053",
   email: "chikabakery@gmail.com",
+  waAdmin: "6281260155053", /* format 62..., tanpa 0, +, spasi, atau strip */
   jumlahItemKatalog: 14,
   fitur: "keranjang",
   validasi: {
@@ -336,5 +337,33 @@ function buatKartuProduk(p) {
     '<a class="btn btn-outline btn-sm" href="' + url + '">Lihat detail' +
     '<span class="visually-hidden"> ' + escapeHTML(p.nama) + "</span></a>" +
     "</div></div></article>"
+  );
+}
+
+function buatLinkWA(teks) {
+  return "https://wa.me/" + CONFIG.waAdmin + "?text=" + encodeURIComponent(teks);
+}
+
+function pesanWAProduk(p) {
+  return (
+    "Halo Chika Cake & Bakery, saya mau pesan:\n" +
+    p.nama + " (" + formatRupiah(p.harga) + ")\n" +
+    "Jumlah: "
+  );
+}
+
+function pesanWAKeranjang(keranjang) {
+  let total = 0;
+  const baris = keranjang.map(function (it, i) {
+    const p = getProdukById(it.id);
+    const sub = p.harga * it.jumlah;
+    total += sub;
+    return (i + 1) + ". " + p.nama + " x" + it.jumlah + " = " + formatRupiah(sub);
+  });
+  return (
+    "Halo Chika Cake & Bakery, saya mau pesan:\n" +
+    baris.join("\n") + "\n" +
+    "Total: " + formatRupiah(total) + "\n\n" +
+    "Nama:\nAlamat/diambil di toko:"
   );
 }
