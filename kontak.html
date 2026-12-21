@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kontak | Chika Cake & Bakery - Hubungi Kami &amp; Tim Pengembang</title>
+  <title>Tentang Kami | Chika Cake & Bakery</title>
   <link rel="icon" type="image/jpeg" href="assets/img/logo.jpeg">
-  <meta name="description" content="Hubungi Chika Cake & Bakery lewat formulir kontak. Kenali tim pengembang website dan tautan repositori proyek.">
+  <meta name="description" content="Profil umum dan informasi alamat Chika Cake & Bakery, pusat oleh-oleh dan bakery di Kabupaten Tapanuli Utara.">
   <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('chika_tema');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches){t='dark'}if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t)}}catch(e){}</script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap">
   <link rel="stylesheet" href="assets/css/style.css">
@@ -27,12 +27,12 @@
       </button>
       <nav aria-label="Navigasi utama">
         <ul class="nav-menu" id="nav-menu">
-        <li><a href="index.html">Beranda</a></li>
-        <li><a href="tentang.html">Tentang</a></li>
-        <li><a href="katalog.html">Katalog</a></li>
-        <li><a href="galeri.html">Galeri</a></li>
-        <li><a href="fitur.html">Keranjang</a></li>
-        <li><a class="active" href="kontak.html" aria-current="page">Kontak</a></li>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a class="active" href="tentang.html" aria-current="page">Tentang</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="fitur.html">Keranjang</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
         </ul>
       </nav>
     </div>
@@ -41,99 +41,64 @@
   <main id="konten">
     <section class="page-header" aria-labelledby="judul-halaman">
       <div class="container">
-        <h1 id="judul-halaman">Kontak Kami</h1>
-        <p>Punya pertanyaan, ingin memesan, atau ingin memberi masukan? Tulis pesan Anda dan kami akan menghubungi Anda secepatnya.</p>
+        <h1 id="judul-halaman">Tentang Chika Cake & Bakery</h1>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="judul-form">
-      <div class="container">
-        <div class="contact-grid">
-          <div class="form-card">
-            <h2 id="judul-form">Kirim Pesan</h2>
-            <p class="form-status" id="status-form" role="status" aria-live="polite" tabindex="-1"></p>
-            <form id="form-kontak" novalidate>
-              <div class="form-group">
-                <label for="nama">Nama</label>
-                <input class="form-control" type="text" id="nama" name="nama" autocomplete="name" maxlength="60" aria-describedby="error-nama">
-                <p class="field-error" id="error-nama" role="alert"></p>
-              </div>
-              <div class="form-group">
-                <label for="kontak">Kontak / Nomor WhatsApp</label>
-                <input class="form-control" type="tel" id="kontak" name="kontak" inputmode="numeric" autocomplete="tel" maxlength="20" placeholder="Contoh: 081234567890" aria-describedby="hint-kontak error-kontak">
-                <p class="form-hint" id="hint-kontak">Diawali 08, hanya angka, minimal 10 digit.</p>
-                <p class="field-error" id="error-kontak" role="alert"></p>
-              </div>
-              <div class="form-group">
-                <label for="pesan">Pesan</label>
-                <textarea class="form-control" id="pesan" name="pesan" rows="6" maxlength="500" aria-describedby="hint-pesan error-pesan"></textarea>
-                <p class="form-hint" id="hint-pesan">Minimal 10 karakter, maksimal 500 karakter.</p>
-                <p class="field-error" id="error-pesan" role="alert"></p>
-              </div>
-              <button class="btn btn-primary btn-block" type="submit">Kirim Pesan</button>
-            </form>
-          </div>
-
-          <div class="form-card">
-            <h2>Informasi Toko</h2>
-            <p><strong>Alamat</strong><br><span data-config="alamat">Kabupaten Tapanuli Utara, Sumatera Utara, Indonesia</span></p>
-            <p><strong>Jam buka</strong><br><span data-config="jamBuka">Setiap hari, 07.00 - 22.00 WIB</span></p>
-            <p><strong>Telepon</strong><br><a href="tel:0812" data-config-href="telepon" data-config="telepon">081260155053</a></p>
-            <p class="mb-0"><strong>Email</strong><br><a href="mailto:chikabakery@gmail.com" data-config-href="email" data-config="email">chikabakery@gmail.com</a></p>
-          </div>
+    <section class="section" aria-labelledby="judul-profil">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <img src="assets/img/brownies-coklat-premium.jpeg" alt="Kotak kuning terbuka berisi brownies cokelat premium dengan taburan meses dan lelehan putih" width="800" height="600">
+        </div>
+        <div class="prose reveal">
+          <h2 id="judul-profil">Profil Usaha</h2>
+          <p>Chika Cake & Bakery merupakan usaha kuliner di bidang toko roti, kue, dan pusat oleh-oleh yang berlokasi di Kota Tarutung, Silangkitang, Siborong-borong, dan Balige. </p>
+          <p>Produk yang dibuat dengan bahan berkualitas dan higienis, tersedia mulai dari aneka roti manis seperti roti cokelat dan roti paha ayam, donat mini dan donat super dengan variasi taburan, bomboloni lembut, hingga aneka bolu jadul, bolu gulung, brownies cokelat premium, serta kue kering kemasan kotak seperti ananas dan biskuit.</p>
+          <p> Harga yang terjangkau—mulai dari roti hingga kue ulang tahun Chika Cake & Bakery melayani kebutuhan camilan keluarga, suguhan acara, maupun bingkisan dengan cita rasa berkualitas.</p>
+          <blockquote>
+            <p>&ldquo;Always Fresh, Always Delicious &mdash; menghadirkan sajian roti, bolu, dan oleh-oleh yang segar setiap hari untuk menemani momen hangat bersama keluarga.&rdquo;</p>
+          </blockquote>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="judul-pesan">
-      <div class="container">
-        <div class="section-head">
-          <h2 id="judul-pesan">Pesan Terkirim</h2>
-          <p>Pesan yang berhasil dikirim tersimpan di peramban ini dan tetap tampil setelah halaman dimuat ulang.</p>
-        </div>
-        <div id="isi-pesan"></div>
-      </div>
-    </section>
-
-    <section class="section section--alt" aria-labelledby="judul-tim">
+    <section class="section section--alt" aria-labelledby="judul-wawancara">
       <div class="container">
         <div class="section-head reveal">
-          <h2 id="judul-tim">Tim Pengembang</h2>
-          <p>Website ini dikembangkan oleh tiga mahasiswa sebagai proyek website UMKM.</p>
+          <h2 id="judul-wawancara">Hasil Observasi &amp; Wawancara</h2>
+          <p>Rangkuman kunjungan lapangan tim ke tiga cabang Chika Cake &amp; Bakery di Tapanuli Utara.</p>
         </div>
-        <div class="team-grid">
-          <article class="team-card reveal">
-            <span class="team-avatar" aria-hidden="true">RM</span>
-            <h3>Rebekha Manalu</h3>
-            <p class="team-nim">NIM: 250305052</p>
-            <ul>
-              <li>Mengatur tampilan dan warna website (CSS)</li>
-              <li>Memastikan tampilan rapi di HP dan laptop</li>
-              <li>Membuat halaman Beranda dan Tentang</li>
-            </ul>
-          </article>
-          <article class="team-card reveal">
-            <span class="team-avatar" aria-hidden="true">MS</span>
-            <h3>Michael Simanjuntak</h3>
-            <p class="team-nim">NIM: 250305050</p>
-            <ul>
-              <li>Membuat kode JavaScript agar daftar produk dan fitur berjalan otomatis</li>
-              <li>Menyimpan data di browser (localStorage)</li>
-              <li>Mengecek isian formulir kontak</li>
-            </ul>
-          </article>
-          <article class="team-card reveal">
-            <span class="team-avatar" aria-hidden="true">FS</span>
-            <h3>Felicia Simanjuntak</h3>
-            <p class="team-nim">NIM: 250305029</p>
-            <ul>
-              <li>Mengumpulkan data harga dan memotret kue/roti langsung di toko</li>
-              <li>Membuat halaman Galeri beserta tampilan perbesar foto (lightbox)</li>
-              <li>Membuat halaman Kontak dan mengecek semua fitur agar tidak ada error</li>
-            </ul>
-          </article>
+        <div class="prose reveal">
+          <p>Tim kami mengunjungi 3 oulet chika cake & bakery di tempat yang berbeda. Tujuannya agar kami mendapatkan informasi yang lebih banyak untuk membangun website mereka. Sebelumnya kami telah meminta izn kepada pemilik dari chika cake & bakery untuk meminta foto produk, informasi, harga produk, dan lain-lain.Dari hasil wawancara tersebut kami mengetahui bahwa chika & cake belum memiliki website sama sekali. Mereka butuh website sebagai sarana promosi. Pemiliknya merasa sangat senang dan antusias di buatkan website ini, dan rencananya akan dikembangkan ke versi yang benar-benar dapat di pergunakan. </p>
+
+          <h3>Cakupan Kunjungan Cabang</h3>
+          <ul>
+            <li><strong>Cabang Tarutung:</strong> dikunjungi oleh Rebekha Manalu pada kamis 18/12/2026.</li> 
+            <li><strong>Cabang Siborongborong:</strong> dikunjungi oleh Michael Simanjuntak pada 18/12/2026.</li> 
+            <li><strong>Cabang Silangkitang:</strong> dikunjungi oleh Felicia Simanjuntak pada 17/12/2026. </li>
+          </ul>
+
+          <blockquote>
+            <p>&ldquo;(Tulis minimal 1 kutipan langsung asli dari pemilik atau staf yang diwawancarai di sini)&rdquo;</p>
+            <footer>&mdash; (Nama atau peran narasumber, dan lokasi cabangnya)</footer>
+          </blockquote>
         </div>
-        <p class="section-foot reveal">Repositori proyek: <a href="https://github.com/rebekhamanalu01-stack/Uas_pemogramanWeb" data-config-href="repoUrl" data-config="repoUrl" target="_blank" rel="noopener noreferrer">https://github.com/rebekhamanalu01-stack/Uas_pemogramanWeb</a></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="judul-alamat">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="judul-alamat">Alamat dan Informasi Toko</h2>
+          <p>Kunjungi kami langsung atau hubungi lewat telepon dan email.</p>
+        </div>
+        <ul class="info-list reveal">
+          <li><strong>Alamat (Tarutung)</strong><span data-config="alamat">Kabupaten Tapanuli Utara, Sumatera Utara, Indonesia</span></li>
+          <li><strong>Cabang Lain</strong><span>Siborongborong (tulis alamat singkat atau hapus jika belum ada) &amp; Silangkitang (tulis alamat singkat atau hapus jika belum ada), Kabupaten Tapanuli Utara</span></li>
+          <li><strong>Jam buka</strong><span data-config="jamBuka">Setiap hari, 07.00 - 22.00 WIB</span></li>
+          <li><strong>Telepon</strong><a href="tel:081260155053" data-config-href="telepon" data-config="telepon">0812-6015-5053</a></li>
+          <li><strong>Email</strong><a href="mailto:chikabakery@gmail.com" data-config-href="email" data-config="email">chikabakery@gmail.com</a></li>
+        </ul>
       </div>
     </section>
   </main>
@@ -142,26 +107,26 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <img class="footer-logo" src="assets/img/logo.jpeg" alt="Logo Chika Cake and Bakery" width="64" height="64" loading="lazy">
-          <h2>Chika Cake and Bakery</h2>
+          <img class="footer-logo" src="assets/img/logo.jpeg" alt="Logo Chika Cake & Bakery" width="64" height="64" loading="lazy">
+          <h2>Chika Cake & Bakery</h2>
           <p data-config="slogan">Always Fresh, Always Delicious</p>
           <p data-config="alamat">Kabupaten Tapanuli Utara, Sumatera Utara, Indonesia</p>
         </div>
         <div>
           <h2>Navigasi</h2>
           <ul class="footer-links">
-          <li><a href="index.html">Beranda</a></li>
-          <li><a href="tentang.html">Tentang</a></li>
-          <li><a href="katalog.html">Katalog</a></li>
-          <li><a href="galeri.html">Galeri</a></li>
-          <li><a href="fitur.html">Keranjang</a></li>
-          <li><a href="kontak.html">Kontak</a></li>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="tentang.html">Tentang</a></li>
+            <li><a href="katalog.html">Katalog</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="fitur.html">Keranjang</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
           </ul>
         </div>
         <div>
           <h2>Hubungi Kami</h2>
           <p data-config="jamBuka">Setiap hari, 07.00 - 22.00 WIB</p>
-          <p><a href="tel:081260155053" data-config-href="telepon" data-config="telepon">081260155053</a></p>
+          <p><a href="tel:081260155053" data-config-href="telepon" data-config="telepon">0812-6015-5053</a></p>
           <p><a href="mailto:chikabakery@gmail.com" data-config-href="email" data-config="email">chikabakery@gmail.com</a></p>
           <p><a href="https://github.com/rebekhamanalu01-stack/Uas_pemogramanWeb" data-config-href="repoUrl">Repositori GitHub</a></p>
         </div>
@@ -174,6 +139,5 @@
 
   <script src="data/data.js"></script>
   <script src="assets/js/main.js"></script>
-  <script src="assets/js/interaktif.js"></script>
 </body>
 </html>
