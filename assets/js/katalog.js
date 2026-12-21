@@ -143,7 +143,8 @@ function initDetail() {
     "<h2>Bahan Utama</h2>" +
     '<ul class="ingredient-list">' + bahan + "</ul>" +
     '<div class="detail-actions">' +
-    '<button class="btn btn-primary" type="button" id="btn-tambah">Tambah ke Keranjang</button>' +
+    '<a class="btn btn-primary" id="btn-wa" href="' + buatLinkWA(pesanWAProduk(p)) + '" target="_blank" rel="noopener">Pesan via WhatsApp</a>' +
+    '<button class="btn btn-outline" type="button" id="btn-tambah">Tambah ke Keranjang</button>' +
     '<a class="btn btn-outline" href="katalog.html">Kembali ke Katalog</a>' +
     "</div>" +
     '<p class="result-info" id="status-detail" role="status" aria-live="polite"></p>' +
