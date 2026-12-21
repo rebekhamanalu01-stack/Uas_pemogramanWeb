@@ -6,6 +6,7 @@ const CONFIG = {
   jamBuka: "Setiap hari, 07.00 - 22.00 WIB",
   telepon: "0812-6015-5053",
   email: "chikabakery@gmail.com",
+  repoUrl: "https://github.com/rebekhamanalu01-stack/Uas_pemogramanWeb",
   waAdmin: "6281260155053", /* format 62..., tanpa 0, +, spasi, atau strip */
   jumlahItemKatalog: 14,
   fitur: "keranjang",
