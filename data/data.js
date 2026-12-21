@@ -1,10 +1,4 @@
 "use strict";
-
-/* =========================================================
-   Chika Cake and Bakery - Data & fungsi bantu bersama
-   Dimuat di halaman yang membutuhkan data produk/galeri/tim.
-   ========================================================= */
-
 const CONFIG = {
   namaToko: "Chika Cake & Bakery",
   slogan: "Always Fresh, Always Delicious",
