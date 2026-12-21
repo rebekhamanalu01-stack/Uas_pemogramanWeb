@@ -6,7 +6,7 @@
    ========================================================= */
 
 const CONFIG = {
-  namaToko: "Chika Cake and Bakery",
+  namaToko: "Chika Cake & Bakery",
   slogan: "Always Fresh, Always Delicious",
   alamat: "Jl. Sisingamangaraja No. 82, Hutatoruan VI, Kec. Tarutung, Kabupaten Tapanuli Utara, Sumatera Utara 22411",
   jamBuka: "Setiap hari, 07.00 - 22.00 WIB",
