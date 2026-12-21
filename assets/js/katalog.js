@@ -1,7 +1,5 @@
 "use strict";
 
-
-
 const KATALOG_SEMUA = "Semua";
 
 const katalogState = {
