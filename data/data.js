@@ -268,7 +268,6 @@ const TIM = [
   }
 ];
 
-/* ---------- Fungsi bantu ---------- */
 
 function fotoSrc(namaFile) {
   return FOTO_DIR + encodeURIComponent(namaFile);
@@ -332,8 +331,7 @@ function buatKartuProduk(p) {
     '<div class="product-card-body">' +
     '<span class="badge">' + escapeHTML(p.kategori) + "</span>" +
     '<h3><a href="' + url + '">' + escapeHTML(p.nama) + "</a></h3>" +
-    "<p>" + escapeHTML(p.ringkas) + "</p>" +
-    '<div class="product-card-foot">' +
+       '<div class="product-card-foot">' +
     '<span class="price">' + formatRupiah(p.harga) + "</span>" +
     '<a class="btn btn-outline btn-sm" href="' + url + '">Lihat detail' +
     '<span class="visually-hidden"> ' + escapeHTML(p.nama) + "</span></a>" +
