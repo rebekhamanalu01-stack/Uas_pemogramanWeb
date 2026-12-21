@@ -1635,3 +1635,14 @@ html.js .team-card.reveal.is-visible:hover {
 :root[data-theme="dark"] img {
   filter: brightness(0.92);
 }
+
+/* Tombol link WhatsApp saat keranjang kosong */
+.btn.is-disabled,
+.btn[aria-disabled="true"] {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.detail-actions {
+  margin-top: var(--space-3);
+}
