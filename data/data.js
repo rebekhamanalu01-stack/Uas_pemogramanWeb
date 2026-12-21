@@ -139,102 +139,106 @@ const PRODUK = [
     porsi: "Satu kotak",
     ketahanan: "Sekitar 1 bulan dalam wadah tertutup",
     unggulan: false
-  }
- ];
-
-const GALERI = [
-  {
-    id: 1,
-    foto: FOTO.kura,
-    judul: "Roti coklat kura-kura",
-    alt: "Tangan memegang nampan berisi roti coklat kura-kura dalam kemasan plastik berlogo Chika",
-    lokasi: "Outlet Chika Cake & Bakery, Tapanuli Utara",
-    tanggal: "2026-12-18",
-    fotografer: "Felicia Simanjuntak"
-  },
-  {
-    id: 2,
-    foto: FOTO.bomboloni,
-    judul: "Bomboloni dalam box kuning",
-    alt: "Kotak kuning berisi bomboloni bertabur gula",
-    lokasi: "Outlet Chika Cake & Bakery, Tapanuli Utara",
-    tanggal: "2026-12-18",
-    fotografer: "Rebekha Manalu"
-  },
-  {
-    id: 3,
-    foto: FOTO.paha,
-    judul: "Roti paha ayam meses cokelat",
-    alt: "Kotak kuning berisi roti paha ayam bertabur meses cokelat pada tusuk",
-    lokasi: "Outlet Chika Cake & Bakery, Tapanuli Utara",
-    tanggal: "2026-12-18",
-    fotografer: "Michael Simanjuntak"
-  },
-  {
-    id: 4,
-    foto: FOTO.donat_mini,
-    judul: "Donat mini mix toping",
-    alt: "Kotak berisi donat mini dengan aneka topping cokelat, putih, dan hijau",
-    lokasi: "Outlet Chika Cake & Bakery, Tapanuli Utara",
-    tanggal: "2026-12-18",
-    fotografer: "Felicia Simanjuntak"
-  },
-  {
-    id: 5,
-    foto: FOTO.donat_super,
-    judul: "Donat super mix toping",
-    alt: "Kotak kuning berisi donat besar dengan aneka topping",
-    lokasi: "Outlet Chika Cake & Bakery, Tapanuli Utara",
-    tanggal: "2026-12-18",
-    fotografer: "Rebekha Manalu"
-  },
-  {
-    id: 6,
-    foto: FOTO.ananas,
-    judul: "Kue ananas per kotak",
-    alt: "Kue ananas berbentuk batang berwarna keemasan di atas alas putih",
-    lokasi: "Outlet Chika Cake & Bakery, Tapanuli Utara",
-    tanggal: "2026-12-18",
-    fotografer: "Michael Simanjuntak"
-  },
-  {
-    id: 7,
-    foto: FOTO.corn,
-    judul: "Biscuit Yummy Corn dan teh hangat",
-    alt: "Kotak Biscuit Yummy rasa corn, biskuit, dan secangkir teh di atas talenan",
-    lokasi: "Outlet Chika Cake & Bakery, Tapanuli Utara",
-    tanggal: "2026-12-18",
-    fotografer: "Felicia Simanjuntak"
   },
   {
     id: 8,
+    nama: "Brownies Coklat Premium",
+    kategori: "Cake & Bolu",
+    harga: 110000,
     foto: FOTO.brownies,
-    judul: "Brownies coklat premium",
     alt: "Kotak kuning terbuka berisi brownies cokelat dengan taburan meses dan lelehan putih",
-    lokasi: "Outlet Chika Cake & Bakery, Tapanuli Utara",
-    tanggal: "2026-12-18",
-    fotografer: "Rebekha Manalu"
+    ringkas: "Brownies cokelat pekat dengan taburan meses dalam box kuning.",
+    deskripsi: "Brownies cokelat premium dengan taburan meses dan hiasan lelehan putih. Dikemas dalam box kuning Chika yang rapi, cocok untuk hadiah maupun oleh-oleh.",
+    bahan: ["Tepung terigu", "Cokelat", "Mentega", "Telur", "Meses cokelat"],
+    porsi: "Satu box",
+    ketahanan: "3 hari pada suhu ruang",
+    unggulan: true
   },
   {
     id: 9,
+    nama: "Biscuit Yummy Peanuts",
+    kategori: "Oleh-Oleh",
+    harga: 35000,
     foto: FOTO.peanuts,
-    judul: "Biscuit Yummy Peanuts",
     alt: "Tumpukan biskuit kacang bundar berwarna cokelat keemasan",
-    lokasi: "Outlet Chika Cake & Bakery, Tapanuli Utara",
-    tanggal: "2026-12-18",
-    fotografer: "Michael Simanjuntak"
+    ringkas: "Biskuit bundar bertabur kacang dengan rasa gurih manis.",
+    deskripsi: "Biscuit Yummy varian peanuts dengan aroma kacang yang khas dan tekstur renyah. Mudah dibawa dan tahan lama.",
+    bahan: ["Tepung terigu", "Kacang tanah", "Mentega", "Gula"],
+    porsi: "Satu kotak",
+    ketahanan: "Sekitar 1 bulan dalam wadah tertutup",
+    unggulan: false
   },
   {
     id: 10,
+    nama: "Bolu Pandan Toping Keju",
+    kategori: "Cake & Bolu",
+    harga: 40000,
     foto: FOTO.bolu,
-    judul: "Bolu jadul motif marmer",
     alt: "Bolu jadul berbentuk cincin dengan corak marmer cokelat dan krem",
-    lokasi: "Outlet Chika Cake & Bakery, Tapanuli Utara",
-    tanggal: "2026-12-18",
-    fotografer: "Felicia Simanjuntak"
+    ringkas: "Bolu pandan lembut dengan taburan keju parut.",
+    deskripsi: "Bolu jadul beraroma pandan dengan taburan keju parut yang gurih. Teksturnya lembut dan cocok untuk teman minum teh.",
+    bahan: ["Tepung terigu", "Telur", "Pandan", "Keju parut", "Mentega"],
+    porsi: "Satu bolu",
+    ketahanan: "2-3 hari pada suhu ruang",
+    unggulan: false
+  },
+  {
+    id: 11,
+    nama: "Bolu Pandan Mix Toping",
+    kategori: "Cake & Bolu",
+    harga: 50000,
+    foto: FOTO.bolu,
+    alt: "Bolu jadul berbentuk cincin dengan corak marmer cokelat dan krem",
+    ringkas: "Bolu pandan dengan beberapa pilihan topping dalam satu bolu.",
+    deskripsi: "Bolu jadul beraroma pandan dengan campuran topping. Cocok untuk yang suka mencoba beberapa rasa sekaligus.",
+    bahan: ["Tepung terigu", "Telur", "Pandan", "Keju parut", "Meses cokelat"],
+    porsi: "Satu bolu",
+    ketahanan: "2-3 hari pada suhu ruang",
+    unggulan: false
+  },
+  {
+    id: 12,
+    nama: "Bolu Coklat",
+    kategori: "Cake & Bolu",
+    harga: 45000,
+    foto: FOTO.bolu,
+    alt: "Bolu jadul berbentuk cincin dengan corak marmer cokelat dan krem",
+    ringkas: "Bolu jadul rasa cokelat yang lembut dan harum.",
+    deskripsi: "Bolu cokelat bertekstur lembut dengan rasa cokelat yang seimbang. Pilihan aman untuk semua usia.",
+    bahan: ["Tepung terigu", "Telur", "Cokelat", "Mentega", "Gula"],
+    porsi: "Satu bolu",
+    ketahanan: "2-3 hari pada suhu ruang",
+    unggulan: false
+  },
+  {
+    id: 13,
+    nama: "Bolu Pisang Jumbo",
+    kategori: "Cake & Bolu",
+    harga: 80000,
+    foto: FOTO.bolu,
+    alt: "Bolu jadul berbentuk cincin dengan corak marmer cokelat dan krem",
+    ringkas: "Bolu pisang ukuran jumbo yang wangi dan lembut.",
+    deskripsi: "Bolu pisang berukuran jumbo dengan aroma pisang yang harum. Pas untuk acara keluarga atau dibagikan ke banyak orang.",
+    bahan: ["Tepung terigu", "Pisang", "Telur", "Mentega", "Gula"],
+    porsi: "Satu bolu jumbo",
+    ketahanan: "2-3 hari pada suhu ruang",
+    unggulan: false
+  },
+  {
+    id: 14,
+    nama: "Bolu Gulung",
+    kategori: "Cake & Bolu",
+    harga: 65000,
+    foto: FOTO.bolu,
+    alt: "Bolu jadul berbentuk cincin dengan corak marmer cokelat dan krem",
+    ringkas: "Bolu gulung lembut dengan isian krim.",
+    deskripsi: "Bolu gulung berlapis krim yang lembut dan mudah dipotong. Cocok untuk hidangan penutup atau suguhan tamu.",
+    bahan: ["Tepung terigu", "Telur", "Mentega", "Krim", "Gula"],
+    porsi: "Satu gulung",
+    ketahanan: "1-2 hari, simpan di tempat sejuk",
+    unggulan: false
   }
 ];
-
 const TIM = [
   {
     nama: "Rebekha Manalu",
