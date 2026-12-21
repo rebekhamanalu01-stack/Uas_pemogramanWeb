@@ -1,6 +1,5 @@
 "use strict";
 
-
 function isiKonfigurasi() {
   if (typeof CONFIG === "undefined") {
     return;
