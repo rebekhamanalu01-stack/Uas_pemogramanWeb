@@ -1,17 +1,4 @@
 "use strict";
-
-/* =========================================================
-   Chika Cake & Bakery - Skrip interaktif (Fase 4)
-   Dipakai di galeri.html (lightbox), fitur.html (keranjang +
-   riwayat localStorage) dan kontak.html (validasi form + pesan).
-   Menu hamburger dan animasi scroll (IntersectionObserver)
-   ditangani assets/js/main.js yang dimuat di ketiga halaman ini;
-   berkas ini hanya memastikan elemen .reveal tidak tertinggal
-   tersembunyi.
-   Bergantung pada data/data.js dan assets/js/main.js (dimuat lebih dulu).
-   ========================================================= */
-
-/* ---------- Fungsi bantu bersama ---------- */
 function bacaStorage(kunci, awal) {
   try {
     const mentah = window.localStorage.getItem(kunci);
@@ -76,9 +63,7 @@ function sembunyikanStatus(el) {
   el.classList.remove("is-visible");
 }
 
-/* =========================================================
-   GALERI: Lightbox buatan sendiri
-   ========================================================= */
+
 function initGaleri() {
   const grid = document.getElementById("galeri-grid");
   const kotak = document.getElementById("lightbox");
@@ -668,7 +653,6 @@ function initKontak() {
   });
 }
 
-/* ---------- Mulai ---------- */
 document.addEventListener("DOMContentLoaded", function () {
   initGaleri();
   initFitur();
