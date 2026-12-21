@@ -297,6 +297,19 @@ function renderKeranjang() {
   const kosong = fiturState.keranjang.length === 0;
   document.getElementById("btn-simpan").disabled = kosong;
   document.getElementById("btn-kosongkan").disabled = kosong;
+
+  const wa = document.getElementById("btn-wa-keranjang");
+  if (wa) {
+    if (kosong) {
+      wa.setAttribute("href", "#");
+      wa.setAttribute("aria-disabled", "true");
+      wa.classList.add("is-disabled");
+    } else {
+      wa.setAttribute("href", buatLinkWA(pesanWAKeranjang(fiturState.keranjang)));
+      wa.removeAttribute("aria-disabled");
+      wa.classList.remove("is-disabled");
+    }
+  }
 }
 
 function ringkasItem(daftar) {
@@ -467,6 +480,12 @@ function initFitur() {
     }
   });
 
+  document.getElementById("btn-wa-keranjang").addEventListener("click", function (e) {
+    if (fiturState.keranjang.length === 0) {
+      e.preventDefault();
+      tampilkanStatus(document.getElementById("status-fitur"), "Keranjang masih kosong. Tambahkan minimal satu produk terlebih dahulu.");
+    }
+  });
   document.getElementById("btn-simpan").addEventListener("click", hitungDanSimpan);
   document.getElementById("btn-kosongkan").addEventListener("click", kosongkanKeranjang);
   document.getElementById("hapus-riwayat").addEventListener("click", hapusRiwayat);
